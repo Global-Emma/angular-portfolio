@@ -1,0 +1,52 @@
+.about-container {
+  max-width: 1000px;
+  margin: auto;
+  padding: 20px;
+}
+
+.about-text {
+  text-align: center;
+  margin-bottom: 40px;
+}
+
+.about-text h1 {
+  font-size: 2.2rem;
+  margin-bottom: 10px;
+}
+
+.about-text p {
+  color: #555;
+  line-height: 1.6;
+}
+
+/* SKILLS SECTION */
+.skills-section h2 {
+  text-align: center;
+  margin-bottom: 20px;
+}
+
+/* GRID */
+.skills-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(140px, 1fr));
+  gap: 15px;
+}
+
+/* SKILL CARD */
+.skill-card {
+  background: white;
+  padding: 15px;
+  text-align: center;
+  border-radius: 12px;
+  font-weight: 500;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+  transition: all 0.3s ease;
+  cursor: pointer;
+}
+
+/* HOVER EFFECT 🔥 */
+.skill-card:hover {
+  transform: translateY(-5px);
+  background: #0f172a;
+  color: white;
+}
